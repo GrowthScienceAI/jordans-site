@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The First 11: A Jordan Legacy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Use the Inter font family */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000;
+            color: #fff;
+            overflow-x: hidden; /* Prevent horizontal scroll */
+        }
+
+        /* Custom styles for the nav */
+        .nav-link {
+            transition: color 0.3s, border-color 0.3s;
+            color: #6b7280; /* gray-500 */
+            border-bottom: 4px solid transparent;
+        }
+
+        .nav-link.active {
+            color: #ef4444; /* red-500 */
+            border-bottom-color: #ef4444;
+        }
+
+        /* Fade-in animation classes */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Prevent layout shift on scrollbar */
+        html {
+            overflow-y: scroll;
+        }
+    </style>
+</head>
+<body class="bg-black">
+
+    <!-- Sticky Navigation -->
+    <nav class="sticky top-0 z-50 w-full bg-black bg-opacity-80 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-20">
+                <h1 class="text-xl md:text-2xl font-bold text-white uppercase">The First 11</h1>
+                <div class="hidden md:flex space-x-6 font-bold text-lg">
+                    <a href="#jordan-I" class="nav-link" id="nav-I">I</a>
+                    <a href="#jordan-II" class="nav-link" id="nav-II">II</a>
+                    <a href="#jordan-III" class="nav-link" id="nav-III">III</a>
+                    <a href="#jordan-IV" class="nav-link" id="nav-IV">IV</a>
+                    <a href="#jordan-V" class="nav-link" id="nav-V">V</a>
+                    <a href="#jordan-VI" class="nav-link" id="nav-VI">VI</a>
+                    <a href="#jordan-VII" class="nav-link" id="nav-VII">VII</a>
+                    <a href="#jordan-VIII" class="nav-link" id="nav-VIII">VIII</a>
+                    <a href="#jordan-IX" class="nav-link" id="nav-IX">IX</a>
+                    <a href="#jordan-X" class="nav-link" id="nav-X">X</a>
+                    <a href="#jordan-XI" class="nav-link" id="nav-XI">XI</a>
+                </div>
+                <!-- Mobile nav just shows numbers -->
+                <div class="md:hidden flex space-x-2 sm:space-x-3 text-sm sm:text-base font-bold overflow-x-auto">
+                    <a href="#jordan-I" class="nav-link px-1" id="nav-I-mobile">I</a>
+                    <a href="#jordan-II" class="nav-link px-1" id="nav-II-mobile">II</a>
+                    <a href="#jordan-III" class="nav-link px-1" id="nav-III-mobile">III</a>
+                    <a href="#jordan-IV" class="nav-link px-1" id="nav-IV-mobile">IV</a>
+                    <a href="#jordan-V" class="nav-link px-1" id="nav-V-mobile">V</a>
+                    <a href="#jordan-VI" class="nav-link px-1" id="nav-VI-mobile">VI</a>
+                    <a href="#jordan-VII" class="nav-link px-1" id="nav-VII-mobile">VII</a>
+                    <a href="#jordan-VIII" class="nav-link px-1" id="nav-VIII-mobile">VIII</a>
+                    <a href="#jordan-IX" class="nav-link px-1" id="nav-IX-mobile">IX</a>
+                    <a href="#jordan-X" class="nav-link px-1" id="nav-X-mobile">X</a>
+                    <a href="#jordan-XI" class="nav-link px-1" id="nav-XI-mobile">XI</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="relative">
+
+        <!-- Hero Section -->
+        <section class="min-h-[60vh] md:min-h-screen flex items-center justify-center text-center relative px-6 fade-in-section is-visible">
+            <div>
+                <h2 class="text-5xl md:text-8xl font-black uppercase text-white">A Legacy in Leather</h2>
+                <p class="text-lg md:text-2xl text-red-600 font-bold mt-4">Exploring the Grails: Jordans I-XI</p>
+                <p class="text-gray-400 mt-6 max-w-2xl mx-auto">Scroll to begin the journey through the most iconic and valuable sneakers ever created, from the one that started it all to the patent leather masterpiece.</p>
+                <div class="text-red-600 mt-12 text-4xl animate-bounce">
+                    &darr;
+                </div>
+            </div>
+        </section>
+
+        <!-- Jordan I -->
+        <section id="jordan-I" class="fade-in-section min-h-screen flex items-center py-20 px-6 relative overflow-hidden">
+            <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30rem] font-black text-gray-900 opacity-50 select-none">I</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative z-10">
+                <div class="w-full">
+                    <img src="https://images.stockx.com/images/Air-Jordan-1-Retro-High-Chicago-2015-Product.jpg?fit=fill&bg=FFFFFF&w=800&h=600&auto=format,compress&q=90&dpr=2"
+                         alt="Air Jordan 1 Chicago"
+                         class="w-full rounded-lg shadow-2xl shadow-red-900/30"
+                         onerror="this.src='https://placehold.co/800x600/b91c1c/ffffff?text=AJ+I&font=inter'">
+                </div>
+                <div>
+                    <h3 class="text-5xl md:text-7xl font-black text-white">AIR JORDAN I</h3>
+                    <p class="text-3xl md:text-4xl font-bold text-red-600 mt-2">"Chicago"</p>
+                    <p class="text-2xl text-gray-400 font-bold mt-1">1985</p>
+                    <p class="text-lg text-gray-300 mt-6 max-w-lg">
+                        The one that started it all. Designed by Peter Moore, the "Chicago" colorway became legendary. Banned by the NBA for (supposedly) violating uniform rules, it became the ultimate symbol of rebellion and the birth of sneaker culture.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jordan II -->
+        <section id="jordan-II" class="fade-in-section min-h-screen flex items-center py-20 px-6 relative overflow-hidden bg-gray-900">
+            <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30rem] font-black text-black opacity-50 select-none">II</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative z-10">
+                <div class="w-full md:order-2">
+                    <img src="https://images.stockx.com/images/Air-Jordan-2-Retro-Chicago-2022-Product.jpg?fit=fill&bg=FFFFFF&w=800&h=600&auto=format,compress&q=90&dpr=2"
+                         alt="Air Jordan 2 Chicago"
+                         class="w-full rounded-lg shadow-2xl shadow-gray-700/30"
+                         onerror="this.src='https://placehold.co/800x600/ffffff/b91c1c?text=AJ+II&font=inter'">
+                </div>
+                <div class="md:order-1">
+                    <h3 class="text-5xl md:text-7xl font-black text-white">AIR JORDAN II</h3>
+                    <p class="text-3xl md:text-4xl font-bold text-red-600 mt-2">"Chicago"</p>
+                    <p class="text-2xl text-gray-400 font-bold mt-1">1986</p>
+                    <p class="text-lg text-gray-300 mt-6 max-w-lg">
+                        The luxury follow-up. Made in Italy with premium leather and faux lizard skin, the AJ2 removed the Swoosh, focusing on luxury and performance. The original molds were famously destroyed, making OG pairs priceless artifacts.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jordan III -->
+        <section id="jordan-III" class="fade-in-section min-h-screen flex items-center py-20 px-6 relative overflow-hidden">
+            <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30rem] font-black text-gray-900 opacity-50 select-none">III</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative z-10">
+                <div class="w-full">
+                    <img src="https://images.stockx.com/images/Air-Jordan-3-Retro-White-Cement-Reimagined-Product.jpg?fit=fill&bg=FFFFFF&w=800&h=600&auto=format,compress&q=90&dpr=2"
+                         alt="Air Jordan 3 White Cement"
+                         class="w-full rounded-lg shadow-2xl shadow-gray-900/30"
+                         onerror="this.src='https://placehold.co/800x600/ffffff/1f2937?text=AJ+III&font=inter'">
+                </div>
+                <div>
+                    <h3 class="text-5xl md:text-7xl font-black text-white">AIR JORDAN III</h3>
+                    <p class="text-3xl md:text-4xl font-bold text-red-600 mt-2">"White Cement"</p>
+                    <p class="text-2xl text-gray-400 font-bold mt-1">1988</p>
+                    <p class="text-lg text-gray-300 mt-6 max-w-lg">
+                        The shoe that saved Nike. Tinker Hatfield's first Jordan design introduced the world to visible Air, elephant print, and the iconic Jumpman logo. Worn by MJ during his legendary 1988 Slam Dunk Contest win, this shoe is pure history.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jordan IV -->
+        <section id="jordan-IV" class="fade-in-section min-h-screen flex items-center py-20 px-6 relative overflow-hidden bg-gray-900">
+            <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30rem] font-black text-black opacity-50 select-none">IV</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative z-10">
+                <div class="w-full md:order-2">
+                    <img src="https://images.stockx.com/images/Air-Jordan-4-Retro-Bred-2019-Product.jpg?fit=fill&bg=FFFFFF&w=800&h=600&auto=format,compress&q=90&dpr=2"
+                         alt="Air Jordan 4 Bred"
+                         class="w-full rounded-lg shadow-2xl shadow-gray-700/30"
+                         onerror="this.src='https://placehold.co/800x600/1f2937/b91c1c?text=AJ+IV&font=inter'">
+                </div>
+                <div class="md:order-1">
+                    <h3 class="text-5xl md:text-7xl font-black text-white">AIR JORDAN IV</h3>
+                    <p class="text-3xl md:text-4xl font-bold text-red-600 mt-2">"Bred"</p>
+                    <p class="text-2xl text-gray-400 font-bold mt-1">1989</p>
+                    <p class="text-lg text-gray-300 mt-6 max-w-lg">
+                        Immortalized by "The Shot." The AJ4 introduced mesh netting, support "wings," and the "Flight" script. This is the shoe MJ wore when he hit the series-winning shot over Craig Ehlo, cementing both his and the shoe's place in clutch history.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jordan V -->
+        <section id="jordan-V" class="fade-in-section min-h-screen flex items-center py-20 px-6 relative overflow-hidden">
+            <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30rem] font-black text-gray-900 opacity-50 select-none">V</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative z-10">
+                <div class="w-full">
+                    <img src="https://images.stockx.com/images/Air-Jordan-5-Retro-Grape-2013-Product.jpg?fit=fill&bg=FFFFFF&w=800&h=600&auto=format,compress&q=90&dpr=2"
+                         alt="Air Jordan 5 Grape"
+                         class="w-full rounded-lg shadow-2xl shadow-purple-900/30"
+                         onerror="this.src='https://placehold.co/800x600/ffffff/6d28d9?text=AJ+V&font=inter'">
+                </div>
+                <div>
+                    <h3 class="text-5xl md:text-7xl font-black text-white">AIR JORDAN V</h3>
+                    <p class="text-3xl md:text-4xl font-bold text-purple-500 mt-2">"Grape"</p>
+                    <p class="text-2xl text-gray-400 font-bold mt-1">1990</p>
+                    <p class="text-lg text-gray-300 mt-6 max-w-lg">
+                        The Fresh Prince. While MJ dominated in other colorways, the "Grape" became a cultural icon thanks to Will Smith on *The Fresh Prince of Bel-Air*. With its shark-tooth midsole inspired by WWII planes and a translucent sole, it was a 90s icon.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jordan VI -->
+        <section id="jordan-VI" class="fade-in-section min-h-screen flex items-center py-20 px-6 relative overflow-hidden bg-gray-900">
+            <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30rem] font-black text-black opacity-50 select-none">VI</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative z-10">
+                <div class="w-full md:order-2">
+                    <img src="https://images.stockx.com/images/Air-Jordan-6-Retro-Black-Infrared-2019-Product.jpg?fit=fill&bg=FFFFFF&w=800&h=600&auto=format,compress&q=90&dpr=2"
+                         alt="Air Jordan 6 Black Infrared"
+                         class="w-full rounded-lg shadow-2xl shadow-red-900/30"
+                         onerror="this.src='https://placehold.co/800x600/000000/dc2626?text=AJ+VI&font=inter'">
+                </div>
+                <div class="md:order-1">
+                    <h3 class="text-5xl md:text-7xl font-black text-white">AIR JORDAN VI</h3>
+                    <p class="text-3xl md:text-4xl font-bold text-red-600 mt-2">"Black Infrared"</p>
+                    <p class="text-2xl text-gray-400 font-bold mt-1">1991</p>
+                    <p class="text-lg text-gray-300 mt-6 max-w-lg">
+                        The Championship Shoe. Worn by Michael Jordan as he secured his first-ever NBA title. The AJ6, inspired by MJ's Porsche, featured a "spoiler" on the heel, a neoprene bootie, and became the symbol of Jordan's first taste of ultimate victory.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jordan VII -->
+        <section id="jordan-VII" class="fade-in-section min-h-screen flex items-center py-20 px-6 relative overflow-hidden">
+            <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30rem] font-black text-gray-900 opacity-50 select-none">VII</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative z-10">
+                <div class="w-full">
+                    <img src="https://images.stockx.com/images/Air-Jordan-7-Retro-Olympic-2012-Product.jpg?fit=fill&bg=FFFFFF&w=800&h=600&auto=format,compress&q=90&dpr=2"
+                         alt="Air Jordan 7 Olympic"
+                         class="w-full rounded-lg shadow-2xl shadow-blue-900/30"
+                         onerror="this.src='https://placehold.co/800x600/ffffff/0e3a65?text=AJ+VII&font=inter'">
+                </div>
+                <div>
+                    <h3 class="text-5xl md:text-7xl font-black text-white">AIR JORDAN VII</h3>
+                    <p class="text-3xl md:text-4xl font-bold text-blue-500 mt-2">"Olympic"</p>
+                    <p class="text-2xl text-gray-400 font-bold mt-1">1992</p>
+                    <p class="text-lg text-gray-300 mt-6 max-w-lg">
+                        The Dream Team. This is the shoe MJ wore as he led the 1992 "Dream Team" to gold in Barcelona. It was the first Jordan to not feature any Nike Air branding on the outside and sported the number 9 on the heel, his Olympic number.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jordan VIII -->
+        <section id="jordan-VIII" class="fade-in-section min-h-screen flex items-center py-20 px-6 relative overflow-hidden bg-gray-900">
+            <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30rem] font-black text-black opacity-50 select-none">VIII</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative z-10">
+                <div class="w-full md:order-2">
+                    <img src="https://images.stockx.com/images/Air-Jordan-8-Retro-Aqua-2015-Product.jpg?fit=fill&bg=FFFFFF&w=800&h=600&auto=format,compress&q=90&dpr=2"
+                         alt="Air Jordan 8 Aqua"
+                         class="w-full rounded-lg shadow-2xl shadow-cyan-900/30"
+                         onerror="this.src='https://placehold.co/800x600/1f2937/06b6d4?text=AJ+VIII&font=inter'">
+                </div>
+                <div class="md:order-1">
+                    <h3 class="text-5xl md:text-7xl font-black text-white">AIR JORDAN VIII</h3>
+                    <p class="text-3xl md:text-4xl font-bold text-cyan-500 mt-2">"Aqua"</p>
+                    <p class="text-2xl text-gray-400 font-bold mt-1">1993</p>
+                    <p class="text-lg text-gray-300 mt-6 max-w-lg">
+                        The All-Star. Famous for its criss-cross straps, chenille tongue logo, and wild 90s color splash. The "Aqua" was an All-Star Game exclusive, a non-Bulls colorway so unique it remains one of the most sought-after to this day.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jordan IX -->
+        <section id="jordan-IX" class="fade-in-section min-h-screen flex items-center py-20 px-6 relative overflow-hidden">
+            <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30rem] font-black text-gray-900 opacity-50 select-none">IX</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative z-10">
+                <div class="w-full">
+                    <img src="https://images.stockx.com/images/Air-Jordan-9-Retro-Olive-Concord-Product.jpg?fit=fill&bg=FFFFFF&w=800&h=600&auto=format,compress&q=90&dpr=2"
+                         alt="Air Jordan 9 Olive"
+                         class="w-full rounded-lg shadow-2xl shadow-slate-900/30"
+                         onerror="this.src='https://placehold.co/800x600/334155/a3a3a3?text=AJ+IX&font=inter'">
+                </div>
+                <div>
+                    <h3 class="text-5xl md:text-7xl font-black text-white">AIR JORDAN IX</h3>
+                    <p class="text-3xl md:text-4xl font-bold text-yellow-700 mt-2">"Olive"</p>
+                    <p class="text-2xl text-gray-400 font-bold mt-1">1993</p>
+                    <p class="text-lg text-gray-300 mt-6 max-w-lg">
+                        The "Global" Shoe. Released during MJ's first retirement to play baseball, the AJ9 was never worn by him on the court. It symbolized his transformation into a global icon, with words in different languages on the sole. The "Olive" was a polarizing, boot-like colorway that became a cult classic.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jordan X -->
+        <section id="jordan-X" class="fade-in-section min-h-screen flex items-center py-20 px-6 relative overflow-hidden bg-gray-900">
+            <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30rem] font-black text-black opacity-50 select-none">X</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative z-10">
+                <div class="w-full md:order-2">
+                    <img src="https://images.stockx.com/images/Air-Jordan-10-Retro-Chicago-2015-Product.jpg?fit=fill&bg=FFFFFF&w=800&h=600&auto=format,compress&q=90&dpr=2"
+                         alt="Air Jordan 10 Chicago"
+                         class="w-full rounded-lg shadow-2xl shadow-gray-700/30"
+                         onerror="this.src='https://placehold.co/800x600/ffffff/b91c1c?text=AJ+X&font=inter'">
+                </div>
+                <div class="md:order-1">
+                    <h3 class="text-5xl md:text-7xl font-black text-white">AIR JORDAN X</h3>
+                    <p class="text-3xl md:text-4xl font-bold text-red-600 mt-2">"Chicago"</p>
+                    <p class="text-2xl text-gray-400 font-bold mt-1">1995</p>
+                    <p class="text-lg text-gray-300 mt-6 max-w-lg">
+                        "I'm back." This was the shoe MJ wore upon his shocking return to the NBA. The sole listed his achievements from '85 to '94, intended as a tribute. With a simple toe cap, it became the shoe of the "Double Nickel" 55-point game at MSG.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jordan XI -->
+        <section id="jordan-XI" class="fade-in-section min-h-screen flex items-center py-20 px-6 relative overflow-hidden">
+            <span class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[30rem] font-black text-gray-900 opacity-50 select-none">XI</span>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative z-10">
+                <div class="w-full">
+                    <img src="https://images.stockx.com/images/Air-Jordan-11-Retro-Concord-2018-Product.jpg?fit=fill&bg=FFFFFF&w=800&h=600&auto=format,compress&q=90&dpr=2"
+                         alt="Air Jordan 11 Concord"
+                         class="w-full rounded-lg shadow-2xl shadow-gray-900/30"
+                         onerror="this.src='https://placehold.co/800x600/ffffff/1f2937?text=AJ+XI&font=inter'">
+                </div>
+                <div>
+                    <h3 class="text-5xl md:text-7xl font-black text-white">AIR JORDAN XI</h3>
+                    <p class="text-3xl md:text-4xl font-bold text-blue-400 mt-2">"Concord"</p>
+                    <p class="text-2xl text-gray-400 font-bold mt-1">1995</p>
+                    <p class="text-lg text-gray-300 mt-6 max-w-lg">
+                        The Grail. Perhaps the most beloved sneaker of all time. Worn during the Bulls' historic 72-10 season and in *Space Jam*, the AJ11 introduced patent leather to basketball. It was formal, futuristic, and pure perfection.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center py-12 bg-gray-900 border-t border-gray-800">
+            <p class="text-gray-500">A creative showcase of Air Jordans I-XI.</p>
+        </footer>
+
+    </main>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" class="fixed bottom-6 right-6 z-50 p-3 bg-red-600 text-white rounded-full shadow-lg transition-opacity duration-300 opacity-0 cursor-pointer hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-opacity-50">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('.fade-in-section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+
+            // --- Fade-in on Scroll ---
+            const sectionObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target); // Optional: only animate once
+                    }
+                });
+            }, {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1 // Triggers when 10% of the section is visible
+            });
+
+            sections.forEach(section => {
+                sectionObserver.observe(section);
+            });
+
+            // --- Active Nav State on Scroll ---
+            const navObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.id;
+                        // Get the roman numeral part (e.g., "I", "II")
+                        const roman = id.split('-')[1];
+
+                        // Remove active class from all nav links
+                        navLinks.forEach(link => {
+                            link.classList.remove('active');
+                        });
+
+                        // Add active class to the current links (desktop and mobile)
+                        const desktopLink = document.getElementById(`nav-${roman}`);
+                        const mobileLink = document.getElementById(`nav-${roman}-mobile`);
+
+                        if (desktopLink) desktopLink.classList.add('active');
+                        if (mobileLink) mobileLink.classList.add('active');
+                    }
+                });
+            }, {
+                root: null,
+                rootMargin: '-50% 0px -50% 0px', // Triggers when the section is in the middle 50% of the viewport
+                threshold: 0
+            });
+
+            // Observe all the shoe sections (not the hero)
+            const shoeSections = document.querySelectorAll('section[id^="jordan-"]');
+            shoeSections.forEach(section => {
+                navObserver.observe(section);
+            });
+
+            // --- Scroll to Top Button Logic ---
+            window.addEventListener('scroll', () => {
+                // Show button if user has scrolled down more than 200px
+                if (window.pageYOffset > 200) {
+                    scrollToTopBtn.classList.remove('opacity-0');
+                    scrollToTopBtn.classList.add('opacity-100');
+                } else {
+                    scrollToTopBtn.classList.remove('opacity-100');
+                    scrollToTopBtn.classList.add('opacity-0');
+                }
+            });
+
+            scrollToTopBtn.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
